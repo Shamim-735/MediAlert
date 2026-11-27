@@ -1,0 +1,60 @@
+name: medialert
+description: MediAlert – Personal Medical Records & Medication Reminder App (English & Bangla).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Local encrypted SQLite database
+  sqflite_sqlcipher: ^3.1.0+1
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  # Security, encryption & biometrics
+  flutter_secure_storage: ^9.2.2
+  encrypt: ^5.0.3
+  crypto: ^3.0.5
+  local_auth: ^2.3.0
+  # Notifications & timezone scheduling
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  # Media, camera & document picking
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  permission_handler: ^11.3.1
+  open_filex: ^4.5.0
+  # Networking & cloud backup
+  http: ^1.2.2
+  # Formatting & utilities
+  intl: ^0.20.3
+  uuid: ^4.5.1
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    background_color: "#2CC56F"
+    theme_color: "#2CC56F"
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#2CC56F"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png
