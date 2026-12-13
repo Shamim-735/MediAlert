@@ -1,21 +1,162 @@
-# MediAlert – Personal Medical Records (Flutter)
+# MediAlert
 
-**Created by Syed Alauddin Shamim**
+<p align="center">
+  <img src="assets/icon/app_icon.png" alt="MediAlert app icon" width="180">
+</p>
 
-A clean, mint-green personal medical records and medication organizer built with Flutter, Dart, Material Design 3, encrypted SQLite (`sqflite_sqlcipher`), AES-256 document storage, local recurring notifications, biometric app lock, encrypted cloud backup/restore, Bangladesh hospital/lab/medicine catalogs, and full **English & Bangla (বাংলা)** live language switching.
+<h1 align="center">MediAlert</h1>
 
-## Included Features
-- **Reference-Faithful UI**: Soft mint-green gradients, rounded white cards, pastel category badges, hand-drawn dashboard underline, hand-drawn oval filter tabs, centered translucent bell reminder screen, and floating emerald-green `+` action button.
-- **English & Bangla (`EN | বাংলা`) Switch**: Instant, persisted bilingual switching available in Onboarding, Login/Register, Navigation Drawer, and Profile & Settings.
-- **Bangladesh Predefined Selectors**: Searchable Bangladesh hospitals, clinics, diagnostic labs, and commonly prescribed medicines with smart auto-fill and instant free-text fallback.
-- **5 Core Modules**: Prescription Storage, Medicine Reminders, Lab Report Organization, Appointment History, and Universal Global Search.
-- **Normalized Encrypted SQLite Schema**: 10 tables with foreign keys, query indexes, SQLCipher encryption on Android/iOS, and a full interactive in-memory preview fallback on Flutter Web.
+<p align="center">
+  <strong>Your personal health companion for medicines, appointments, prescriptions, and medical records.</strong>
+</p>
 
-## Quick Start
-```powershell
-Expand-Archive -Path medialert_app.zip -DestinationPath . -Force
-cd medialert
-flutter create .
+<p align="center">
+  Built with <strong>Flutter</strong> • Available in <strong>English &amp; বাংলা</strong> • Designed for <strong>everyday health management</strong>
+</p>
+
+> **Created by Syed Alauddin Shamim**
+
+MediAlert is a clean, privacy-focused medical records and medication management app. It helps users track daily medicines, receive reminders, store prescriptions and reports, manage appointments, and organize health information in one secure place.
+
+---
+
+## Highlights
+
+- **Smart medication calendar** with scheduled, taken, skipped, and upcoming doses
+- **Dose reminders** with take-now, skip-dose, and take-later actions
+- **Secure records** for prescriptions, lab reports, and appointment history
+- **Universal search** across medicines and medical records
+- **Medicine organization** with categories, dosage, timing, and instructions
+- **English and Bangla interface** with instant language switching
+- **Biometric app lock** with fingerprint or Face ID
+- **Encrypted local storage** and encrypted cloud backup/restore
+- **Bangladesh-focused catalogs** for hospitals, labs, clinics, and medicines
+
+---
+
+## App Screens
+
+### Create Account
+
+A simple onboarding flow for creating a protected personal account with full name, email, and password.
+
+### Medicine Calendar
+
+View today's appointments and medicine schedule together. Each medicine card shows its dose, timing, instructions, and status.
+
+### Dose Reminder
+
+A clear, centered reminder screen shows the exact dose time and medicine information, with quick actions for **Mark as Taken**, **Take Later**, or **Skip Dose**.
+
+### Medicine Library
+
+Browse all medicines in a searchable, categorized grid. Find antibiotics, antihistamines, NSAIDs, ACE medicines, gastric medicines, and more.
+
+### Security & Backup
+
+Protect the app with biometric authentication and manage encrypted automatic cloud backups or restore a saved vault.
+
+### Profile & Settings
+
+View app and creator information, manage account settings, switch language, and control security and backup preferences.
+
+---
+
+## Core Features
+
+| Area | What MediAlert does |
+|---|---|
+| **Medicines** | Schedule doses, track medicines, filter categories, and view dosage details |
+| **Calendar** | Organize appointments and medication activity by day |
+| **Records** | Store prescriptions and medical reports in a structured records system |
+| **Appointments** | Keep appointment history and upcoming plans in one place |
+| **Search** | Find medicine and health records quickly |
+| **Security** | Lock access with biometrics and protect stored data |
+| **Backup** | Create or restore encrypted backups |
+| **Localization** | Switch live between English and Bangla |
+
+---
+
+## Technology
+
+- **Framework:** Flutter
+- **Language:** Dart
+- **Platform Support:** Android, iOS, Web, Windows, macOS, and Linux projects
+- **Local Database:** SQLCipher-encrypted SQLite
+- **Document Storage:** AES-256 encrypted file storage
+- **Authentication:** Local account handling with biometric app lock
+- **Notifications:** Local recurring medicine reminders
+- **UI:** Material 3, custom mint-green design, responsive cards, and bilingual labels
+
+---
+
+## Project Structure
+
+```text
+lib/
+├── app.dart              # App configuration
+├── main.dart             # Application entry point
+├── core/                 # Shared constants, theme, security, and utilities
+├── data/                 # Models and local data repositories
+├── features/             # Screens and feature implementations
+└── state/                # Application state management
+```
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Android Studio, VS Code, or another compatible IDE
+- A supported device, emulator, or browser
+
+### Run Locally
+
+```bash
 flutter pub get
+flutter run
+```
+
+### Run on Web
+
+```bash
 flutter run -d chrome
 ```
+
+---
+
+## Key Packages
+
+- `sqflite_sqlcipher` – encrypted local database
+- `flutter_local_notifications` – medication reminders
+- `local_auth` – biometric app lock
+- `flutter_secure_storage` – secure local values
+- `encrypt` / `crypto` – encrypted document and backup handling
+- `image_picker` / `file_picker` – image and document selection
+- `google_fonts` – polished typography
+
+---
+
+## Privacy & Security
+
+MediAlert is designed around local-first health data management:
+
+- Sensitive database access can be protected with SQLCipher
+- Documents can be encrypted before storage
+- Biometric authentication can restrict app access
+- Backup and restore operations support encrypted cloud vault use
+
+> Always review app permissions and backup settings before storing real medical or personal data.
+
+---
+
+## About the Developer
+
+**Syed Alauddin Shamim** created MediAlert as a personal health management project focused on usability, security, bilingual access, and Bangladesh-specific health information.
+
+## License
+
+License information has not been added to this repository yet.
