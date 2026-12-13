@@ -36,10 +36,6 @@ MediAlert is a clean, privacy-focused medical records and medication management 
 
 ## App Screens
 
-<p align="center">
-  <img src="assets/icon/app_icon.png" alt="MediAlert app icon" width="140">
-</p>
-
 <table align="center">
   <tr>
     <td align="center" width="20%">
