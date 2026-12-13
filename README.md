@@ -36,29 +36,36 @@ MediAlert is a clean, privacy-focused medical records and medication management 
 
 ## App Screens
 
-### Create Account
-
-A simple onboarding flow for creating a protected personal account with full name, email, and password.
-
-### Medicine Calendar
-
-View today's appointments and medicine schedule together. Each medicine card shows its dose, timing, instructions, and status.
-
-### Dose Reminder
-
-A clear, centered reminder screen shows the exact dose time and medicine information, with quick actions for **Mark as Taken**, **Take Later**, or **Skip Dose**.
-
-### Medicine Library
-
-Browse all medicines in a searchable, categorized grid. Find antibiotics, antihistamines, NSAIDs, ACE medicines, gastric medicines, and more.
-
-### Security & Backup
-
-Protect the app with biometric authentication and manage encrypted automatic cloud backups or restore a saved vault.
-
-### Profile & Settings
-
-View app and creator information, manage account settings, switch language, and control security and backup preferences.
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/dose-reminder.png" alt="Medicine dose reminder" width="220"><br>
+      <strong>Medicine Reminders</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/calendar.png" alt="Medicine calendar" width="220"><br>
+      <strong>Medicine Calendar</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/medicines.png" alt="Medicine library" width="220"><br>
+      <strong>Medicine Library</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/create-account.png" alt="Create account" width="220"><br>
+      <strong>Create Account</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/screenshots/security-profile.png" alt="Security and profile settings" width="220"><br>
+      <strong>Security &amp; Backup</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/icon/app_icon.png" alt="MediAlert app logo" width="220"><br>
+      <strong>MediAlert Brand</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
