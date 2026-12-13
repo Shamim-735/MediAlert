@@ -36,33 +36,31 @@ MediAlert is a clean, privacy-focused medical records and medication management 
 
 ## App Screens
 
+<p align="center">
+  <img src="assets/icon/app_icon.png" alt="MediAlert app icon" width="140">
+</p>
+
 <table align="center">
   <tr>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/dose-reminder.png" alt="Medicine dose reminder" width="220"><br>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/dose-reminder.png" alt="Medicine dose reminder" width="180"><br>
       <strong>Medicine Reminders</strong>
     </td>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/calendar.png" alt="Medicine calendar" width="220"><br>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/calendar.png" alt="Medicine calendar" width="180"><br>
       <strong>Medicine Calendar</strong>
     </td>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/medicines.png" alt="Medicine library" width="220"><br>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/medicines.png" alt="Medicine library" width="180"><br>
       <strong>Medicine Library</strong>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/create-account.png" alt="Create account" width="220"><br>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/create-account.png" alt="Create account" width="180"><br>
       <strong>Create Account</strong>
     </td>
-    <td align="center" width="33%">
-      <img src="assets/screenshots/security-profile.png" alt="Security and profile settings" width="220"><br>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/security-profile.png" alt="Security and profile settings" width="180"><br>
       <strong>Security &amp; Backup</strong>
-    </td>
-    <td align="center" width="33%">
-      <img src="assets/icon/app_icon.png" alt="MediAlert app logo" width="220"><br>
-      <strong>MediAlert Brand</strong>
     </td>
   </tr>
 </table>
