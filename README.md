@@ -43,23 +43,23 @@ MediAlert is a clean, privacy-focused medical records and medication management 
 <table align="center">
   <tr>
     <td align="center" width="20%">
-      <img src="assets/screenshots/dose-reminder.png" alt="Medicine dose reminder" width="180"><br>
-      <strong>Medicine Reminders</strong>
-    </td>
-    <td align="center" width="20%">
-      <img src="assets/screenshots/calendar.png" alt="Medicine calendar" width="180"><br>
-      <strong>Medicine Calendar</strong>
-    </td>
-    <td align="center" width="20%">
-      <img src="assets/screenshots/medicines.png" alt="Medicine library" width="180"><br>
-      <strong>Medicine Library</strong>
-    </td>
-    <td align="center" width="20%">
-      <img src="assets/screenshots/create-account.png" alt="Create account" width="180"><br>
+      <img src="assets/screenshots/create-account.png" alt="Create account" width="180" height="400"><br>
       <strong>Create Account</strong>
     </td>
     <td align="center" width="20%">
-      <img src="assets/screenshots/security-profile.png" alt="Security and profile settings" width="180"><br>
+      <img src="assets/screenshots/dose-reminder.png" alt="Medicine dose reminder" width="180" height="400"><br>
+      <strong>Medicine Reminders</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/calendar.png" alt="Medicine calendar" width="180" height="400"><br>
+      <strong>Medicine Calendar</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/medicines.png" alt="Medicine library" width="180" height="400"><br>
+      <strong>Medicine Library</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="assets/screenshots/security-profile.png" alt="Security and profile settings" width="180" height="400"><br>
       <strong>Security &amp; Backup</strong>
     </td>
   </tr>
